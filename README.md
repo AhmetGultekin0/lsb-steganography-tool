@@ -4,7 +4,7 @@ A Python-based command-line tool for hiding and revealing text messages within i
 
 ## Overview
 
-This tool allows you to encode secret text messages into image files by modifying the least significant bits of each pixel's RGB values. The changes are imperceptible to the human eye, making it an effective way to hide information in plain sight.
+This tool allows you to encode secret text messages into image files by modifying the least significant bits of each pixel's RGB values. The changes are imperceptible to the human eye, making it an[...]
 
 ## Features
 
@@ -23,7 +23,7 @@ This tool allows you to encode secret text messages into image files by modifyin
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/AhmetGultekin0/lsb-steganography-tool.git
+git clone https://github.com/shemmus/lsb-steganography-tool.git
 cd lsb-steganography-tool
 ```
 
@@ -74,7 +74,7 @@ python steganography.py decode -i secret_photo.png
 
 The tool uses LSB (Least Significant Bit) steganography:
 
-1. **Encoding**: The text message is converted to binary and embedded into the least significant bits of the RGB values of each pixel. A delimiter (binary `11111111`) is appended to mark the end of the message.
+1. **Encoding**: The text message is converted to binary and embedded into the least significant bits of the RGB values of each pixel. A delimiter (binary `11111111`) is appended to mark the end o[...]
 
 2. **Decoding**: The tool reads the least significant bit of each RGB value sequentially until it encounters the delimiter, then reconstructs the original message.
 
